@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=220&section=header&text=SUDHANSU%20KUMAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20BUILDER&descSize=15&descAlignY=60&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+My+Personal+AI+Assistant;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Projects;Learning+Something+New+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+MYRA+Personal+AI+Assistant;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Projects;Learning+Something+New+Every+Day" />
 
 <br/>
 
@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/GitHub-sudx--code-181717?style=for-the-badge&logo=github" />
 </a>
 <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-7C3AED?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Building-SUDHU%20AI-238636?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Building-MYRA-238636?style=for-the-badge" />
 
 </div>
 
@@ -51,7 +51,7 @@ I'm **Sudhanshu Kumar**, a developer interested in Artificial Intelligence, soft
 
 I enjoy exploring new technologies, experimenting with ideas and building practical projects.
 
-My journey is focused on learning through development and creating applications that solve real problems.
+My journey is focused on learning through development and creating applications that solve real-world problems.
 
 ---
 
@@ -68,7 +68,7 @@ My journey is focused on learning through development and creating applications 
 - ⚡ Learning backend engineering
 - 📱 Exploring Flutter application development
 - 🧠 Experimenting with local AI models
-- 🚀 Developing my personal AI assistant
+- 🚀 Building MYRA, my personal AI assistant
 - 🔍 Interested in intelligent automation
 
 </td>
@@ -85,9 +85,10 @@ interests:
   - Artificial Intelligence
   - Software Development
   - Automation
+  - Backend Engineering
 
 current_project:
-  - SUDHU AI
+  - MYRA
 
 learning:
   - Python
@@ -138,8 +139,8 @@ learning:
 <td>SQLite</td>
 </tr>
 <tr>
-<td>Current Project</td>
-<td>SUDHU AI</td>
+<td>Flagship Project</td>
+<td>MYRA</td>
 </tr>
 </table>
 
@@ -179,7 +180,7 @@ learning:
 
 <div align="center">
 
-## 🤖 SUDHU AI
+## 🤖 MYRA
 
 ### My Personal AI Assistant
 
@@ -188,27 +189,39 @@ learning:
 
 </div>
 
-**SUDHU AI** is my personal AI assistant project, currently under development.
+**MYRA** is my flagship personal AI assistant project, currently under development.
 
-My goal is to build an intelligent assistant combining AI conversations, voice interaction, conversation memory and future automation capabilities.
+My vision is to build a personal assistant that brings together AI conversations, voice interaction, memory, coding assistance and intelligent automation in one experience.
+
+MYRA is being designed as a cross-platform assistant with a focus on useful features, a modern interface and a reliable backend.
+
+## Project Goals
+
+- 🧠 AI-powered conversations
+- 🎙️ Voice interaction
+- 💬 Conversation history and memory
+- 💻 Coding and development assistance
+- 🌐 Web-based information assistance
+- ⚙️ Intelligent automation
+- 📱 Cross-platform application experience
 
 ## Project Technology
 
 <table>
 <tr>
 <th>Component</th>
-<th>Technology</th>
+<th>Planned Technology</th>
 <th>Purpose</th>
 </tr>
 <tr>
 <td>Frontend</td>
 <td>Flutter</td>
-<td>Chat interface</td>
+<td>Cross-platform user interface</td>
 </tr>
 <tr>
 <td>Backend</td>
 <td>FastAPI</td>
-<td>Backend services</td>
+<td>Backend services and APIs</td>
 </tr>
 <tr>
 <td>AI Model</td>
@@ -227,42 +240,42 @@ My goal is to build an intelligent assistant combining AI conversations, voice i
 </tr>
 <tr>
 <td>Voice Output</td>
-<td>macOS say</td>
 <td>Text-to-speech</td>
+<td>Spoken AI responses</td>
 </tr>
 <tr>
 <td>Database</td>
 <td>SQLite</td>
-<td>Conversation storage</td>
+<td>Conversation and application data</td>
 </tr>
 </table>
 
 <details>
-<summary><b>🔍 Explore SUDHU AI Components</b></summary>
+<summary><b>🔍 Explore MYRA Components</b></summary>
 
 ### 🖥️ Flutter Frontend
 
-A Flutter-based interface for interacting with the personal AI assistant.
+A modern interface for interacting with MYRA across supported platforms.
 
 ### ⚡ FastAPI Backend
 
-Backend services that handle application requests and AI communication.
+Backend services designed to handle application requests, AI communication and assistant capabilities.
 
 ### 🧠 AI Engine
 
-Qwen3 running through Ollama for conversational responses.
+Local AI model integration using Qwen3 through Ollama.
 
 ### 🎙️ Speech Recognition
 
-Faster-Whisper for converting speech into text.
+Faster-Whisper for converting spoken input into text.
 
 ### 🔊 Voice Output
 
-macOS `say` for text-to-speech functionality.
+Text-to-speech functionality for spoken assistant responses.
 
 ### 🗃️ Conversation Storage
 
-SQLite for storing conversation-related information.
+SQLite for storing conversation-related and application data.
 
 </details>
 
@@ -273,23 +286,23 @@ SQLite for storing conversation-related information.
 <div align="center">
 
 ```text
-             ┌─────────────────────────┐
-             │        SUDHU AI         │
-             │     Flutter Frontend    │
-             └────────────┬────────────┘
-                          │
-                          ▼
-             ┌─────────────────────────┐
-             │        FastAPI          │
-             │      Backend API        │
-             └────────────┬────────────┘
-                          │
-            ┌─────────────┼─────────────┐
-            ▼             ▼             ▼
-       ┌─────────┐   ┌──────────┐   ┌─────────┐
-       │  Qwen3  │   │  Speech  │   │ SQLite  │
-       │ Ollama  │   │ Services │   │ Memory  │
-       └─────────┘   └──────────┘   └─────────┘
+                 ┌─────────────────────────┐
+                 │          MYRA           │
+                 │    Flutter Frontend     │
+                 └────────────┬────────────┘
+                              │
+                              ▼
+                 ┌─────────────────────────┐
+                 │        FastAPI          │
+                 │      Backend API        │
+                 └────────────┬────────────┘
+                              │
+              ┌───────────────┼───────────────┐
+              ▼               ▼               ▼
+         ┌─────────┐    ┌──────────┐    ┌─────────┐
+         │  Qwen3  │    │  Speech  │    │ SQLite  │
+         │ Ollama  │    │ Services │    │  Data   │
+         └─────────┘    └──────────┘    └─────────┘
 ```
 
 </div>
@@ -466,6 +479,10 @@ SQLite for storing conversation-related information.
 
 <a href="https://github.com/sudx-code">
 <img src="https://img.shields.io/badge/GitHub-sudx--code-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/sudhanshu-kumar-271a35379/">
+<img src="https://img.shields.io/badge/LinkedIn-Sudhanshu%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 </div>
