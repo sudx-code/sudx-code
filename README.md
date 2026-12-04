@@ -63,7 +63,7 @@ My journey is focused on learning through development and creating applications 
 
 ### Who Am I?
 
-- 💻 Interested in software development
+- 💻 Interested in software development and freelancing 
 - 🤖 Exploring Artificial Intelligence
 - ⚡ Learning backend engineering
 - 📱 Exploring Flutter application development
